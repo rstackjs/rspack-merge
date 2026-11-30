@@ -28,11 +28,11 @@
     "test:watch": "rs test --watch"
   },
   "devDependencies": {
-    "@rspack/core": "^2.3.2",
-    "@types/node": "^24.19.2",
-    "rstack": "^0.9.1",
+    "@rspack/core": "^2.3.4",
+    "@types/node": "^24.19.4",
+    "rstack": "^0.9.5",
     "terser-webpack-plugin": "^5.6.1",
     "typescript": "^7.0.2"
   },
-  "packageManager": "pnpm@12.21.0"
+  "packageManager": "pnpm@12.23.0"
 }
